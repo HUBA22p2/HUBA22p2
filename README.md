@@ -7,4 +7,4 @@ Systems administrator from Kyiv, moving into DevOps.
 **Work with:** Linux, Windows Server, networking, VPN, Bash
 **Learning:** Docker, CI/CD, AWS, Terraform
 
-Open to fully remote roles. [LinkedIn](посилання)
+Open to fully remote roles. [LinkedIn](https://www.linkedin.com/in/oleksii-rudyi/)
